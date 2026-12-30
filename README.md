@@ -1,16 +1,23 @@
-<div align="center">
+<p align="center">
   <img src="figures/walkvlm_logo.png" alt="WalkVLM" width="40%">
-</div>
+</p>
 
-<div align="center">
-  <a href="https://huggingface.co/collections/xiaoyuan1996/walkvlm"><img src="https://img.shields.io/badge/Hugging%20Face-WalkVLM-FFD21E?logo=huggingface&logoColor=white" alt="Hugging Face"></a>
-  <a href="https://arxiv.org/abs/2412.20903"><img src="https://img.shields.io/badge/arXiv-2412.20903-b31b1b?logo=arxiv&logoColor=white" alt="arXiv 2412.20903"></a>
-  <a href="https://arxiv.org/abs/2508.16070"><img src="https://img.shields.io/badge/arXiv-2508.16070-b31b1b?logo=arxiv&logoColor=white" alt="arXiv 2508.16070"></a>
-</div>
+<p align="center">
+  <a href="https://huggingface.co/collections/xiaoyuan1996/walkvlm"><img src="https://img.shields.io/badge/Hugging%20Face-Collection-FFD21E?logo=huggingface&logoColor=white" alt="WalkVLM collection on Hugging Face"></a>&nbsp;
+  <a href="https://arxiv.org/abs/2412.20903"><img src="https://img.shields.io/badge/arXiv-WalkVLM-b31b1b?logo=arxiv&logoColor=white" alt="WalkVLM paper (arXiv:2412.20903)"></a>&nbsp;
+  <a href="https://arxiv.org/abs/2508.16070"><img src="https://img.shields.io/badge/arXiv-WalkVLM--LR-b31b1b?logo=arxiv&logoColor=white" alt="WalkVLM-LR paper (arXiv:2508.16070)"></a>
+</p>
 
-WalkVLM uses vision-language models to provide concise walking reminders for people who are blind or have low vision.
+<p align="center"><strong>Walking reminders for people who are blind or have low vision</strong></p>
 
-**[WalkVLM-LR](./WalkVLM-LR/)** is the maintained implementation: it reduces redundant reminders with GRPO rewards and an Environment Awareness Discriminator (EAD).
+<p align="center">
+  <a href="#method--dataset">Method &amp; Dataset</a> ·
+  <a href="#-examples">Examples</a> ·
+  <a href="#released-resources">Released resources</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#-code-structure">Code structure</a> ·
+  <a href="#-citation">Citation</a>
+</p>
 
 ## Method & Dataset
 
