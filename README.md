@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="figures/walkvlm_logo.png" alt="WalkVLM" width="60%">
+  <img src="figures/walkvlm_logo.png" alt="WalkVLM" width="40%">
 </div>
 
 <div align="center">
