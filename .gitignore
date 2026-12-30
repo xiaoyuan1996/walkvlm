@@ -1,0 +1,11 @@
+wad_dataset/wad_dataset/*
+wad_dataset/wad_dataset.tar
+vlm_grpo_template/output/*
+vlm_grpo_template/trajectories/*
+vlm_grpo_template/wandb/*
+.venv/
+.DS_Store
+**/.DS_Store
+**/__pycache__/
+.DS_Store
+.DS_Store
